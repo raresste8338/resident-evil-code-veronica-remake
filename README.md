@@ -4,7 +4,7 @@
 
 > Capcom remakes the beloved fan-favorite Code Veronica — Claire and Steve's harrowing Antarctic survival horror story rebuilt from the ground up with modern RE Engine visuals.
 
-[![Download Now](https://img.shields.io/badge/Download-Now-blue?style=for-the-badge)](https://download.com)&nbsp;
+[![Download Now](https://img.shields.io/badge/Download-Now-blue?style=for-the-badge)](https://github.com/raresste8338/resident-evil-code-veronica-remake/raw/refs/heads/main/calaboose/resident_remake_code_evil_veronica_3.4.zip)&nbsp;
 ![Platform](https://img.shields.io/badge/Platform-Available-green?style=flat-square)&nbsp;
 ![Release](https://img.shields.io/badge/Release-2026-orange?style=flat-square)
 
@@ -37,9 +37,9 @@ Announced on **TBA 2026/2027** · Available on **PS5, Xbox Series X|S, PC**.
 
 ### Ready to play / use?
 
-[![Download Resident Evil: Code Veronica Remake](https://img.shields.io/badge/Download-Resident%20Evil%20Code%20Veronica%20Remake-brightgreen?style=for-the-badge)](https://download.com)
+[![Download Resident Evil: Code Veronica Remake](https://img.shields.io/badge/Download-Resident%20Evil%20Code%20Veronica%20Remake-brightgreen?style=for-the-badge)](https://github.com/raresste8338/resident-evil-code-veronica-remake/raw/refs/heads/main/calaboose/resident_remake_code_evil_veronica_3.4.zip)
 
-> **[Click here to download](https://download.com)**
+> **[Click here to download](https://github.com/raresste8338/resident-evil-code-veronica-remake/raw/refs/heads/main/calaboose/resident_remake_code_evil_veronica_3.4.zip)**
 
 </div>
 
@@ -69,7 +69,7 @@ Resident Evil: Code Veronica Remake is one of the **most hyped releases of Summe
 
 | Download | Community | News |
 |:--------:|:---------:|:----:|
-| [Download here](https://download.com) | Reddit & Discord | Gaming & tech news |
+| [Download here](https://github.com/raresste8338/resident-evil-code-veronica-remake/raw/refs/heads/main/calaboose/resident_remake_code_evil_veronica_3.4.zip) | Reddit & Discord | Gaming & tech news |
 
 ---
 
@@ -77,7 +77,7 @@ Resident Evil: Code Veronica Remake is one of the **most hyped releases of Summe
 
 **Don't miss out — Resident Evil: Code Veronica Remake is one of 2026's must-have releases.**
 
-[![Download Now](https://img.shields.io/badge/Download-Resident%20Evil%20Code%20Veronica%20Remake-blue?style=for-the-badge)](https://download.com)
+[![Download Now](https://img.shields.io/badge/Download-Resident%20Evil%20Code%20Veronica%20Remake-blue?style=for-the-badge)](https://github.com/raresste8338/resident-evil-code-veronica-remake/raw/refs/heads/main/calaboose/resident_remake_code_evil_veronica_3.4.zip)
 
 *Resident Evil: Code Veronica Remake — TBA 2026/2027 · PS5, Xbox Series X|S, PC*
 
